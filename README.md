@@ -2,7 +2,19 @@
 
 The 1987 Spectrum game by Gremlin Graphics, enhanced for the ZX Spectrum Next with [SPO/OGE](https://github.com/StalePixels/SPOOGE). He-Man walks the city, finds the chords that open the way to Eternia, and meets Skeletor.
 
-![He-Man and Skeletor in the throne room](docs/screenshots/skeletor.png)
+<img src="docs/screenshots/skeletor.png" width="256" height="192" alt="He-Man and Skeletor in front of the throne, with a ball of fire between them"> <img src="docs/screenshots/park.png" width="256" height="192" alt="Four troopers shoot at He-Man in the park"> <img src="docs/screenshots/scrapyard.png" width="256" height="192" alt="He-Man kicks at his rival in the scrapyard at night">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Masters of the Universe Enhancer](https://spun.nextbestnetwork.com/catalogue/g52pmq). On a Next with SPUN:
+
+```
+.spun get g52pmq
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/g52pmq/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/masters_of_the_universe](https://www.stalepixels.com/dev/spooge/masters_of_the_universe/).
+
+## What is new
 
 It plays the same game by the same rules. What is new:
 
