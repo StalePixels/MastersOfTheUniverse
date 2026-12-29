@@ -16,7 +16,7 @@ Or download the [zip](https://spun.nextbestnetwork.com/catalogue/g52pmq/download
 
 ## What is new
 
-It plays the same game by the same rules. What is new:
+It plays the same game by the same rules, with these differences:
 
 - 256 colours: the streets, the scrapyard, the store, the throne room, the faces and the loading screen are painted again. Each district has its own colour, as before.
 - Every figure is a hardware sprite with its own colours.
